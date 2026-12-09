@@ -1,1 +1,2 @@
 # Ewu_Lost-Found
+EWU Lost & Found Management System is a PHP and MySQL web app where East West University students report lost or found items, and security admins manage them. Admins approve found items deposited in the office and match them to lost requests by category, location, date and secret description. They then grant the item to its owner. It uses role-based login, bcrypt-hashed passwords, prepared statements, and database views, triggers and transactions to keep records secure and consistent.
